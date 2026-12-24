@@ -1,26 +1,24 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Acceptance Criteria and DOR</title>
 
     <style>
         body {
-            font-family: Arial;
-            background-color: #f0f4fa;
+            font-family: Arial, sans-serif;
+            background: #f1f5fc;
             margin: 0;
             color: #17264a;
         }
 
         header {
-            background-color: #102653;
+            background: #102653;
             color: white;
             text-align: center;
-            padding: 25px;
-        }
-
-        h1 {
-            margin: 5px;
+            padding: 30px;
         }
 
         .container {
@@ -28,28 +26,22 @@
             margin: 25px auto;
         }
 
-        .intro {
-            background: #dce9ff;
+        .intro, .card, .dor, .conclusion {
+            background: white;
             padding: 20px;
-            border-radius: 10px;
             margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        h2 {
+            color: #2457c5;
         }
 
         .stories {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
             gap: 15px;
-        }
-
-        .card {
-            background: white;
-            padding: 15px;
-            border-radius: 10px;
-            box-shadow: 0 2px 8px #ccc;
-        }
-
-        .card h2 {
-            color: #2457c5;
         }
 
         table {
@@ -62,48 +54,35 @@
             color: white;
         }
 
-        th, td {
+        td, th {
             border: 1px solid #ccc;
             padding: 10px;
             text-align: left;
         }
 
-        .dor {
-            background: white;
-            padding: 20px;
-            margin-top: 25px;
-            border-radius: 10px;
-        }
-
         .dor label {
             display: block;
             margin: 12px;
-            cursor: pointer;
-        }
-
-        input {
-            margin-right: 10px;
         }
 
         button {
             background: #2457c5;
             color: white;
             border: none;
-            padding: 10px 18px;
-            border-radius: 5px;
+            padding: 12px 20px;
+            border-radius: 6px;
             cursor: pointer;
-        }
-
-        #result {
-            color: green;
-            font-weight: bold;
         }
 
         .conclusion {
             background: #d9f8e5;
-            padding: 20px;
-            margin-top: 20px;
-            border-radius: 10px;
+        }
+
+        footer {
+            text-align: center;
+            background: #102653;
+            color: white;
+            padding: 15px;
         }
 
         @media(max-width: 650px) {
@@ -131,37 +110,26 @@
             story must satisfy to be accepted.
         </p>
 
-        <p>
-            <b>Given:</b> Initial situation
-            <br><br>
-            <b>When:</b> User performs an action
-            <br><br>
-            <b>Then:</b> Expected result
-        </p>
+        <p><b>Given:</b> Initial situation</p>
+        <p><b>When:</b> User performs an action</p>
+        <p><b>Then:</b> Expected result</p>
     </div>
 
-    <h2>Acceptance Criteria for Six User Stories</h2>
+    <h1>Acceptance Criteria for Six User Stories</h1>
 
     <div class="stories">
 
         <div class="card">
             <h2>1. User Registration</h2>
-
             <p>As a student, I want to register an account.</p>
 
             <table>
-                <tr>
-                    <th>Given</th>
-                    <th>When</th>
-                    <th>Then</th>
-                </tr>
-
+                <tr><th>Given</th><th>When</th><th>Then</th></tr>
                 <tr>
                     <td>Student is on registration page</td>
                     <td>Enters valid details</td>
                     <td>Account is created</td>
                 </tr>
-
                 <tr>
                     <td>Invalid email</td>
                     <td>Clicks Register</td>
@@ -172,22 +140,15 @@
 
         <div class="card">
             <h2>2. User Login</h2>
-
-            <p>As a student, I want to log in to my account.</p>
+            <p>As a student, I want to log in.</p>
 
             <table>
-                <tr>
-                    <th>Given</th>
-                    <th>When</th>
-                    <th>Then</th>
-                </tr>
-
+                <tr><th>Given</th><th>When</th><th>Then</th></tr>
                 <tr>
                     <td>Account exists</td>
                     <td>Enters correct password</td>
                     <td>Login successful</td>
                 </tr>
-
                 <tr>
                     <td>Wrong password</td>
                     <td>Clicks Login</td>
@@ -198,22 +159,15 @@
 
         <div class="card">
             <h2>3. View Events</h2>
-
             <p>As a student, I want to view college events.</p>
 
             <table>
-                <tr>
-                    <th>Given</th>
-                    <th>When</th>
-                    <th>Then</th>
-                </tr>
-
+                <tr><th>Given</th><th>When</th><th>Then</th></tr>
                 <tr>
                     <td>Student is logged in</td>
                     <td>Opens Events page</td>
                     <td>Events are displayed</td>
                 </tr>
-
                 <tr>
                     <td>No events available</td>
                     <td>Opens Events page</td>
@@ -224,48 +178,34 @@
 
         <div class="card">
             <h2>4. Register for Event</h2>
-
             <p>As a student, I want to register for an event.</p>
 
             <table>
-                <tr>
-                    <th>Given</th>
-                    <th>When</th>
-                    <th>Then</th>
-                </tr>
-
+                <tr><th>Given</th><th>When</th><th>Then</th></tr>
                 <tr>
                     <td>Event is available</td>
                     <td>Clicks Register</td>
                     <td>Registration successful</td>
                 </tr>
-
                 <tr>
                     <td>Already registered</td>
                     <td>Clicks Register again</td>
-                    <td>Duplicate registration is rejected</td>
+                    <td>Duplicate registration rejected</td>
                 </tr>
             </table>
         </div>
 
         <div class="card">
             <h2>5. Manage Events (Admin)</h2>
-
-            <p>As an admin, I want to manage college events.</p>
+            <p>As an admin, I want to manage events.</p>
 
             <table>
-                <tr>
-                    <th>Given</th>
-                    <th>When</th>
-                    <th>Then</th>
-                </tr>
-
+                <tr><th>Given</th><th>When</th><th>Then</th></tr>
                 <tr>
                     <td>Admin is logged in</td>
                     <td>Adds a new event</td>
                     <td>Event is created</td>
                 </tr>
-
                 <tr>
                     <td>Event exists</td>
                     <td>Updates event details</td>
@@ -276,22 +216,15 @@
 
         <div class="card">
             <h2>6. View Participants</h2>
-
-            <p>As an admin, I want to view registered participants.</p>
+            <p>As an admin, I want to view participants.</p>
 
             <table>
-                <tr>
-                    <th>Given</th>
-                    <th>When</th>
-                    <th>Then</th>
-                </tr>
-
+                <tr><th>Given</th><th>When</th><th>Then</th></tr>
                 <tr>
                     <td>Admin is logged in</td>
                     <td>Opens participant list</td>
                     <td>Participants are displayed</td>
                 </tr>
-
                 <tr>
                     <td>No participants registered</td>
                     <td>Opens participant list</td>
@@ -303,100 +236,48 @@
     </div>
 
     <div class="dor">
-
         <h1>Definition of Ready (DOR)</h1>
 
         <p>
-            DOR is a checklist used to ensure that a user
-            story is ready before development begins.
+            DOR is a checklist to ensure that a user story
+            is ready before development begins.
         </p>
 
         <h2>DOR Checklist</h2>
 
-        <label>
-            <input type="checkbox" class="check">
-            User story is clearly written.
-        </label>
+        <label><input type="checkbox"> User story is clearly written.</label>
 
-        <label>
-            <input type="checkbox" class="check">
-            Requirements are properly defined.
-        </label>
+        <label><input type="checkbox"> Requirements are properly defined.</label>
 
-        <label>
-            <input type="checkbox" class="check">
-            Acceptance criteria are available.
-        </label>
+        <label><input type="checkbox"> Acceptance criteria are available.</label>
 
-        <label>
-            <input type="checkbox" class="check">
-            All required information is available.
-        </label>
+        <label><input type="checkbox"> Required information is available.</label>
 
-        <label>
-            <input type="checkbox" class="check">
-            UI design is available if required.
-        </label>
+        <label><input type="checkbox"> UI design is available if required.</label>
 
-        <label>
-            <input type="checkbox" class="check">
-            Dependencies are identified.
-        </label>
+        <label><input type="checkbox"> Dependencies are identified.</label>
 
-        <label>
-            <input type="checkbox" class="check">
-            Story is estimated by the development team.
-        </label>
+        <label><input type="checkbox"> Story is estimated by the team.</label>
 
-        <label>
-            <input type="checkbox" class="check">
-            Product owner has approved the story.
-        </label>
-
-        <button onclick="checkDOR()">Check Progress</button>
-
-        <p id="result"></p>
+        <label><input type="checkbox"> Product owner has approved the story.</label>
 
     </div>
 
     <div class="conclusion">
-
         <h2>Conclusion</h2>
 
         <p>
-            Acceptance criteria help the development team
-            understand what needs to be implemented.
-            DOR ensures that every user story is ready
-            before development begins.
+            Acceptance criteria help developers understand
+            what needs to be implemented. DOR ensures that
+            every user story is ready before development begins.
         </p>
-
     </div>
 
 </div>
 
-<script>
-
-function checkDOR() {
-
-    let checks = document.querySelectorAll(".check");
-
-    let completed = 0;
-
-    checks.forEach(function(item) {
-
-        if (item.checked) {
-            completed++;
-        }
-
-    });
-
-    document.getElementById("result").innerHTML =
-        completed + " out of " + checks.length +
-        " checklist points completed.";
-
-}
-
-</script>
+<footer>
+    <p>College Event Management System | GitHub Project</p>
+</footer>
 
 </body>
 </html>
