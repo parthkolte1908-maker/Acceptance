@@ -97,4 +97,4 @@ Both help in developing a quality College Event Management System.
 
 **Project:** College Event Management System
 
-**Document:** DOR_DOD.md
+
